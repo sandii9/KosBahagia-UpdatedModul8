@@ -1,0 +1,31 @@
+{
+  "services": [
+    {
+      "id": 1,
+      "title": "Kamar Premium A1",
+      "price": "Rp 1.500.000",
+      "type": "Single Bed",
+      "status": "Tersedia",
+      "description": "Fasilitas lengkap dengan AC, WiFi, kamar mandi dalam, dan water heater.",
+      "image": "/gambar/kamar-1.png"
+    },
+    {
+      "id": 2,
+      "title": "Kamar Standard B3",
+      "price": "Rp 1.000.000",
+      "type": "Single Bed",
+      "status": "Penuh",
+      "description": "Fasilitas kipas angin, WiFi, dan kamar mandi luar yang bersih.",
+      "image": "/gambar/kamar-2.png"
+    },
+    {
+      "id": 3,
+      "title": "Kamar Deluxe C2",
+      "price": "Rp 2.000.000",
+      "type": "Queen Bed",
+      "status": "Tersedia",
+      "description": "Kamar luas dengan balkon pribadi, AC, TV, dan pembersihan rutin.",
+      "image": "/gambar/kamar-3.png"
+    }
+  ]
+}
